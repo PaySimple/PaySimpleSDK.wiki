@@ -45,7 +45,9 @@ CreateCustomerAsync creates a new Customer
 | customer | Customer | Customer to create | 
 
 #### Returns:
+```
 Customer
+```
 
 #### Example:
 
@@ -82,7 +84,9 @@ GetAchAccountsAsync gets all Ach accounts associated with a Customer
 | customerId | int | CustomerId of the customer to get the accounts for | 
 
 #### Returns:
+```
 IEnumerable<Ach>
+```
 
 #### Example:
 
@@ -99,7 +103,9 @@ GetAllAccountsAsync get all Ach & Credit Card accounts associated with a Custome
 | customerId | int | CustomerId of the customer to get the accounts for | 
 
 #### Returns:
+```
 AccountList
+```
 
 #### Example:
 
@@ -116,7 +122,9 @@ GetCreditCardAccountsAsync gets all Credit Card accounts associated with a Custo
 | customerId | int | CustomerId of the customer to get the accounts for | 
 
 #### Returns:
+```
 IEnumerable<CreditCard>
+```
 
 #### Example:
 
@@ -133,7 +141,9 @@ GetCustomerAsync gets a specifc Customer
 | customerId | int | CustomerId of the customer to get | 
 
 #### Returns:
+```
 Customer
+```
 
 #### Example:
 
@@ -154,7 +164,9 @@ GetCustomersAsync gets a list of Customers
 | lite | bool | Get a lite version of the returned object | Default: false
 
 #### Returns:
+```
 PagedResult<IEnumerable<Customer>>
+```
 
 #### Example:
 
@@ -175,7 +187,9 @@ GetDefaultAchAccountAsync gets the default Ach Account associated with a Custome
 | customerId | int | CustomerId of the customer | 
 
 #### Returns:
+```
 Ach
+```
 
 #### Example:
 
@@ -192,7 +206,9 @@ GetDefaultCreditCardAccountAsync gets the default CreditCard Account associated 
 | customerId | int | CustomerId of the customer | 
 
 #### Returns:
+```
 CreditCard
+```
 
 #### Example:
 
@@ -217,7 +233,9 @@ GetPaymentPlansAsync gets Customer Payment Plans
 | lite | bool | Get a lite version of the returned object | Default: false
 
 #### Returns:
+```
 PagedResult<IEnumerable<PaymentPlan>>
+```
 
 #### Example:
 
@@ -246,7 +264,9 @@ GetPaymentsAsync gets Customer Payments
 | lite | bool | Get a lite version of the returned object | Default: false
 
 #### Returns:
+```
 PagedResult<IEnumerable<Payment>>
+```
 
 #### Example:
 
@@ -281,7 +301,9 @@ GetPaymentSchedulesAsync gets Customer Payment Schedules (PaymentPlans and Recur
 | lite | bool | Get a lite version of the returned object | Default: false
 
 #### Returns:
+```
 PagedResult<IEnumerable<PaymentScheduleList>>
+```
 
 #### Example:
 
@@ -307,7 +329,9 @@ GetRecurringPaymentSchedulesAsync gets Customer Recurring Payment Schedules
 | lite | bool | Get a lite version of the returned object | Default: false
 
 #### Returns:
+```
 PagedResult<IEnumerable<RecurringPayment>>
+```
 
 #### Example:
 
@@ -343,7 +367,9 @@ UpdateCustomerAsync updates an existing Customer
 | customer | Customer | Customer to update | 
 
 #### Returns:
+```
 Customer
+```
 
 #### Example:
 
