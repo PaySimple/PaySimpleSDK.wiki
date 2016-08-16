@@ -1,4 +1,4 @@
-[Home](https://bitbucket.org/scottlance/paysimplesdk/wiki/Home) | [Account Service](https://github.com/PaySimple/PaySimpleSDK/wiki/AccountService) | [Customer Service](https://bitbucket.org/scottlance/paysimplesdk/wiki/CustomerService) | [Payment Service](https://bitbucket.org/scottlance/paysimplesdk/wiki/PaymentService) | [Payment Schedule Service](https://bitbucket.org/scottlance/paysimplesdk/wiki/PaymentScheduleService) | [PagedResult<T>](https://bitbucket.org/scottlance/paysimplesdk/wiki/PagedResult) | [Exceptions](https://bitbucket.org/scottlance/paysimplesdk/wiki/Exceptions)
+[Home](https://github.com/PaySimple/PaySimpleSDK/wiki) | [Account Service](https://github.com/PaySimple/PaySimpleSDK/wiki/AccountService) | [Customer Service](https://github.com/PaySimple/PaySimpleSDK/wiki/CustomerService) | [Payment Service](https://github.com/PaySimple/PaySimpleSDK/wiki/PaymentService) | [Payment Schedule Service](https://github.com/PaySimple/PaySimpleSDK/wiki/PaymentScheduleService) | [PagedResult<T>](https://github.com/PaySimple/PaySimpleSDK/wiki/PagedResult) | [Exceptions](https://github.com/PaySimple/PaySimpleSDK/wiki/Exceptions)
 
 # Account Service
 
