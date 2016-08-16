@@ -34,11 +34,11 @@ That's it!
 Visit the following documentation pages for each of the SDK services:
 
 * [Account Service](https://github.com/PaySimple/PaySimpleSDK/wiki/AccountService)
-* [Customer Service](https://bitbucket.org/scottlance/paysimplesdk/wiki/CustomerService)
-* [Payment Service](https://bitbucket.org/scottlance/paysimplesdk/wiki/PaymentService)
-* [Payment Schedule Service](https://bitbucket.org/scottlance/paysimplesdk/wiki/PaymentScheduleService)
+* [Customer Service](https://github.com/PaySimple/PaySimpleSDK/wiki/CustomerService)
+* [Payment Service](https://github.com/PaySimple/PaySimpleSDK/wiki/PaymentService)
+* [Payment Schedule Service](https://github.com/PaySimple/PaySimpleSDK/wiki/PaymentScheduleService)
 
 Visit the documentation for usage on the PagedResult<T> class and PaySimple Exceptions:
 
-* [PagedResult<T>](https://bitbucket.org/scottlance/paysimplesdk/wiki/PagedResult)
-* [Exceptions](https://bitbucket.org/scottlance/paysimplesdk/wiki/Exceptions)
+* [PagedResult<T>](https://github.com/PaySimple/PaySimpleSDK/wiki/PagedResult)
+* [Exceptions](https://github.com/PaySimple/PaySimpleSDK/wiki/Exceptions)
