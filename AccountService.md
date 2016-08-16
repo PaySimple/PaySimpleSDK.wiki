@@ -38,7 +38,9 @@ CreateAccountAsync is a convenience method that will create a new Ach or CreditC
 | account | T | Account to create | T must be either Ach or CreditCard |
 
 #### Returns:
+```
 T
+```
 
 #### Example:
 
@@ -76,7 +78,9 @@ CreateAchAccountAsync creates a new Ach Account
 | account | Ach | Ach Account to create | 
 
 #### Returns:
+```
 Ach
+```
 
 #### Example:
 
@@ -102,7 +106,9 @@ CreateCreditCardAccountAsync creates a new CreditCard Account
 | account | CreditCard | Credit Card Account to create |
 
 #### Returns:
+```
 CreditCard
+```
 
 #### Example:
 
@@ -155,7 +161,9 @@ GetAchAccountAsync gets an existing Ach Account
 | accountId | int | Id of the account to get | 
 
 #### Returns:
+```
 Ach
+```
 
 #### Example:
 
@@ -172,7 +180,9 @@ GetCreditCardAccountAsync gets an existing Credit Card Account
 | accountId | int | Id of the account to get | 
 
 #### Returns:
+```
 CreditCard
+```
 
 #### Example:
 
@@ -189,7 +199,9 @@ UpdateAchAccountAsync updates an existing Ach Account
 | account | Ach | Ach Account to update | 
 
 #### Returns:
+```
 Ach
+```
 
 #### Example:
 
@@ -216,7 +228,9 @@ UpdateCreditCardAccountAsync updates an existing CreditCard Account
 | account | CreditCard | Credit Card Account to update |
 
 #### Returns:
+```
 CreditCard
+```
 
 #### Example:
 
