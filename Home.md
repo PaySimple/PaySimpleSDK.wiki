@@ -40,5 +40,5 @@ Visit the following documentation pages for each of the SDK services:
 
 Visit the documentation for usage on the PagedResult&lt;T&gt; class and PaySimple Exceptions:
 
-* [PagedResult<T>](https://github.com/PaySimple/PaySimpleSDK/wiki/PagedResult)
+* [PagedResult&lt;T&gt;](https://github.com/PaySimple/PaySimpleSDK/wiki/PagedResult)
 * [Exceptions](https://github.com/PaySimple/PaySimpleSDK/wiki/Exceptions)
