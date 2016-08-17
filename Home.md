@@ -38,7 +38,7 @@ Visit the following documentation pages for each of the SDK services:
 * [Payment Service](https://github.com/PaySimple/PaySimpleSDK/wiki/Payment-Service)
 * [Payment Schedule Service](https://github.com/PaySimple/PaySimpleSDK/wiki/Payment-Schedule-Service)
 
-Visit the documentation for usage on the PagedResult&lt;T%gt; class and PaySimple Exceptions:
+Visit the documentation for usage on the PagedResult&lt;T&gt; class and PaySimple Exceptions:
 
 * [PagedResult<T>](https://github.com/PaySimple/PaySimpleSDK/wiki/PagedResult)
 * [Exceptions](https://github.com/PaySimple/PaySimpleSDK/wiki/Exceptions)
