@@ -7,8 +7,10 @@ The Payment Service is used to create, get, reverse and void payments.  The SDK 
 * CreateNewAccountPaymentAsync<T>
 * CreateNewCustomerPaymentAsync<T>
 * CreatePaymentAsync
+* GetCheckoutAsync
 * GetPaymentAsync
 * GetPaymentsAsync
+* GetPaymentTokenAsync
 * ReversePaymentAsync
 * VoidPaymentAsync
 
@@ -120,6 +122,18 @@ var payment = new Payment
 var result = await paymentService.CreatePaymentAsync(payment);
 ```
 ***
+### GetCheckoutTokenAsync
+GetCheckoutTokenAsync gets a token that will identify you during the checkout process
+#### Returns:
+CheckoutToken
+
+#### Example:
+
+```
+var checkoutToken = await paymentService.GetCheckoutTokenAsync();
+```
+
+***
 ### GetPaymentAsync
 GetPaymentAsync gets a specific payment
 
@@ -169,6 +183,28 @@ var status = new List<PaymentStatus>
 	PaymentStatus.Returned
 };
 var payments = await customerService.GetPaymentsAsync(status, PaymentSort.Amount);
+```
+***
+### GetPaymentTokenAsync
+GetPaymentTokenAsync gets a token that represents protected card data for a payment account
+
+#### Parameters: 
+| Parameter Name | Type | Description | Notes |
+|---|---|---|---|
+| request | PaymentTokenRequest | Information about the protected card data to get a token for | 
+#### Returns:
+PaymentToken
+
+#### Example:
+
+```
+var tokenRequest = new PaymentTokenRequest
+{
+	CustomerAccountId = 123456,
+	CustomerId = 44444,
+	Cvv = "999"
+};
+var paymentToken = await paymentService.GetPaymentTokenAsync(tokenRequest);
 ```
 ***
 ### ReversePaymentAsync
