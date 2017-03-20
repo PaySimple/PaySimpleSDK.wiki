@@ -17,6 +17,8 @@ The Customer Service is used to create, get, update and delete Customer records.
 * GetPaymentsAsync
 * GetPaymentSchedulesAsync
 * GetRecurringPaymentSchedulesAsync
+* MatchOrCreateCustomerAndCreditCardAccountAsync
+* MatchOrCreateCustomerAndAchAccountAsync
 * SetDefaultAccountAsync
 * UpdateCustomerAsync
 
@@ -341,6 +343,58 @@ var recurringSchedules = await customerService.GetRecurringPaymentSchedulesAsync
 
 // Get all expired recurring payment schedules for customer id 123456 sorted by next payment amount ascending with a page size of 50 using lite records
 var recurringSchedules = await customerService.GetRecurringPaymentSchedulesAsync(123456, status: ScheduleStatus.Expired, sortBy: ScheduleSort.PaymentAmount, pageSize: 50, lite = true);
+```
+***
+### MatchOrCreateCustomerAndCreditCardAccountAsync
+MatchOrCreateCustomerAndCreditCardAccountAsync will match or create a customer and credit card with each other
+#### Parameters: 
+| Parameter Name | Type | Description | Notes |
+|---|---|---|---|		
+| request| CustomerAndAccountRequest | Customer and credit card account information | 
+
+#### Example:
+
+```
+var customerAndCreditCard = new CustomerAndAccountRequest
+{
+	Customer = new Customer
+	{
+		Email = "mail@mail.com"
+	},
+	CreditCardAccount = new CreditCard
+	{
+		CreditCardNumber = "4111111111111111",
+		BillingZipCode = "55555",
+		Issuer = Issuer.Visa
+	}
+};
+await customerService.MatchOrCreateCustomerAndCreditCardAccountAsync(customerAndCreditCard);
+```
+***
+### MatchOrCreateCustomerAndAchAccountAsync
+MatchOrCreateCustomerAndAchAccountAsync sets a Customer Account to be the default account for Ach and CreditCard
+
+#### Parameters: 
+| Parameter Name | Type | Description | Notes |
+|---|---|---|---|		
+| request| CustomerAndAccountRequest | Customer and ach account information | 
+
+#### Example:
+
+```
+var customerAndAch = new CustomerAndAccountRequest
+{
+	Customer = new Customer
+	{
+		Email = "myemail@mail.com"
+	},
+	AchAccount = new Ach
+	{
+		RoutingNumber = "131111114",
+		AccountNumber = "751111111"
+	}
+};
+await customerService.MatchOrCreateCustomerAndAchAccountAsync(customerAndAch);
 ```
 ***
 ### SetDefaultAccountAsync
