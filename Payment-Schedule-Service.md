@@ -218,7 +218,7 @@ var customerRecurringPayment = new NewCustomerRecurringPayment<Ach>
 	{
 		PaymentAmount = 25.00M
 		ExecutionFrequencyType = ExecutionFrequencyType.FirstOfMonth,		
-		StartDate = DateTime.Now
+		StartDate = DateTime.Now.AddDays(1)
 	}
 };
 
@@ -245,7 +245,7 @@ var recurringPayment = new RecurringPayment
 {
 	PaymentAmount = 25.00M
 	ExecutionFrequencyType = ExecutionFrequencyType.FirstOfMonth,		
-	StartDate = DateTime.Now
+	StartDate = DateTime.Now.AddDays(1)
 };
 
 var result = await customerService.CreateRecurringPaymentAsync(recurringPayment);
