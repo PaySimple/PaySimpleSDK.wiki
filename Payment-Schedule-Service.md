@@ -16,7 +16,7 @@ The Payment Schedule Service is used to create, get, delete, update, pause, resu
 * GetAllPaymentSchedulesAsync
 * GetPaymentPlanPaymentsAsync
 * GetPaymentPlanScheduleAsync
-* GetRecurringPaymentsAsync
+* GetRecurringSchedulePaymentsAsync
 * GetRecurringScheduleAsync
 * PausePaymentPlanAsync
 * PauseRecurringPaymentAsync
@@ -280,17 +280,17 @@ await customerService.DeleteRecurringPaymentAsync(123456);
 ```
 ***
 ### GetAllPaymentSchedulesAsync
-GetAllPaymentSchedulesAsync all existing Recurring Payments
+GetAllPaymentSchedulesAsync all existing payment schedules where a schedule can be of two types: payment plan, recurring payment
 
 #### Returns:
 ```
-Result<IEnumerable<RecurringPayment>>
+Result<IEnumerable<PaymentSchedule>>
 ```
 
 #### Example:
 
 ```
-var recurringPayments = await customerService.GetAllPaymentSchedulesAsync();
+var paymentSchedules = await customerService.GetAllPaymentSchedulesAsync();
 ```
 ***
 ### GetPaymentPlanPaymentsAsync
@@ -331,8 +331,8 @@ PaymentPlan
 var paymentPlan = await customerService.GetPaymentPlanScheduleAsync(123456);
 ```
 ***
-### GetRecurringPaymentsAsync
-GetRecurringPaymentsAsync all payments for a specific Recurring Payment
+### GetRecurringSchedulePaymentsAsync
+GetRecurringSchedulePaymentsAsync all payments for a specific Recurring Schedule
 
 #### Parameters: 
 | Parameter Name | Type | Description | Notes |
@@ -347,7 +347,7 @@ PagedResult<IEnumerable<Payment>>
 #### Example:
 
 ```
-var payments = await customerService.GetRecurringPaymentsAsync(123456);
+var payments = await customerService.GetRecurringSchedulePaymentsAsync(123456);
 ```
 ***
 ### GetRecurringScheduleAsync
