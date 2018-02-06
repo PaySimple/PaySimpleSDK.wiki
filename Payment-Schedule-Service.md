@@ -16,7 +16,7 @@ The Payment Schedule Service is used to create, get, delete, update, pause, resu
 * GetAllPaymentSchedulesAsync
 * GetPaymentPlanPaymentsAsync
 * GetPaymentPlanScheduleAsync
-* GetRecurringPaymentsAsync
+* GetRecurringSchedulePaymentsAsync
 * GetRecurringScheduleAsync
 * PausePaymentPlanAsync
 * PauseRecurringPaymentAsync
@@ -146,7 +146,7 @@ var paymentPlan = new PaymentPlan
 	StartDate = DateTime.Now
 }
 
-var result = await customerService.CreatePaymentPlanAsync(paymentPlan);
+var result = await paymentScheduleService.CreatePaymentPlanAsync(paymentPlan);
 ```
 ***
 ### CreateNewAccountRecurringPaymentAsync<T>
@@ -248,7 +248,7 @@ var recurringPayment = new RecurringPayment
 	StartDate = DateTime.Now.AddDays(1)
 };
 
-var result = await customerService.CreateRecurringPaymentAsync(recurringPayment);
+var result = await paymentScheduleService.CreateRecurringPaymentAsync(recurringPayment);
 ```
 ***
 ### DeletePaymentPlanAsync
@@ -262,7 +262,7 @@ DeletePaymentPlanAsync deletes an existing PaymentPlan
 #### Example:
 
 ```
-await customerService.DeletePaymentPlanAsync(123456);
+await paymentScheduleService.DeletePaymentPlanAsync(123456);
 ```
 ***
 ### DeleteRecurringPaymentAsync
@@ -276,21 +276,21 @@ DeleteRecurringPaymentAsync deletes an existing RecurringPayment
 #### Example:
 
 ```
-await customerService.DeleteRecurringPaymentAsync(123456);
+await paymentScheduleService.DeleteRecurringPaymentAsync(123456);
 ```
 ***
 ### GetAllPaymentSchedulesAsync
-GetAllPaymentSchedulesAsync all existing Recurring Payments
+GetAllPaymentSchedulesAsync all existing payment schedules where a schedule can be of two types: payment plan, recurring payment
 
 #### Returns:
 ```
-Result<IEnumerable<RecurringPayment>>
+Result<IEnumerable<PaymentSchedule>>
 ```
 
 #### Example:
 
 ```
-var recurringPayments = await customerService.GetAllPaymentSchedulesAsync();
+var paymentSchedules = await paymentScheduleService.GetAllPaymentSchedulesAsync();
 ```
 ***
 ### GetPaymentPlanPaymentsAsync
@@ -309,7 +309,7 @@ PagedResult<IEnumerable<Payment>>
 #### Example:
 
 ```
-var payments = await customerService.GetPaymentPlanPaymentsAsync(123456);
+var payments = await paymentScheduleService.GetPaymentPlanPaymentsAsync(123456);
 ```
 ***
 ### GetPaymentPlanScheduleAsync
@@ -328,11 +328,11 @@ PaymentPlan
 #### Example:
 
 ```
-var paymentPlan = await customerService.GetPaymentPlanScheduleAsync(123456);
+var paymentPlan = await paymentScheduleService.GetPaymentPlanScheduleAsync(123456);
 ```
 ***
-### GetRecurringPaymentsAsync
-GetRecurringPaymentsAsync all payments for a specific Recurring Payment
+### GetRecurringSchedulePaymentsAsync
+GetRecurringSchedulePaymentsAsync all payments for a specific Recurring Schedule
 
 #### Parameters: 
 | Parameter Name | Type | Description | Notes |
@@ -347,7 +347,7 @@ PagedResult<IEnumerable<Payment>>
 #### Example:
 
 ```
-var payments = await customerService.GetRecurringPaymentsAsync(123456);
+var payments = await paymentScheduleService.GetRecurringSchedulePaymentsAsync(123456);
 ```
 ***
 ### GetRecurringScheduleAsync
@@ -366,7 +366,7 @@ RecurringPayment
 #### Example:
 
 ```
-var recurringPayment = await customerService.GetRecurringScheduleAsync(123456);
+var recurringPayment = await paymentScheduleService.GetRecurringScheduleAsync(123456);
 ```
 ***
 ### PausePaymentPlanAsync
@@ -381,7 +381,7 @@ PausePaymentPlanAsync pauses an existing Payment Plan
 #### Example:
 
 ```
-await customerService.PausePaymentPlanAsync(123456, DateTime.Now.AddMonths(2));
+await paymentScheduleService.PausePaymentPlanAsync(123456, DateTime.Now.AddMonths(2));
 ```
 ***
 ### PauseRecurringPaymentAsync
@@ -396,7 +396,7 @@ PauseRecurringPaymentAsync pauses an existing Recurring Payment
 #### Example:
 
 ```
-await customerService.PauseRecurringPaymentAsync(123456, DateTime.Now.AddMonths(2));
+await paymentScheduleService.PauseRecurringPaymentAsync(123456, DateTime.Now.AddMonths(2));
 ```
 ***
 ### ResumePaymentPlanAsync
@@ -410,7 +410,7 @@ ResumePaymentPlanAsync resumes a paused Payment Plan
 #### Example:
 
 ```
-await customerService.ResumePaymentPlanAsync(123456);
+await paymentScheduleService.ResumePaymentPlanAsync(123456);
 ```
 ***
 ### ResumeRecurringPaymentAsync
@@ -424,7 +424,7 @@ ResumeRecurringPaymentAsync resumes a paused Recurring Payment
 #### Example:
 
 ```
-await customerService.ResumeRecurringPaymentAsync(123456);
+await paymentScheduleService.ResumeRecurringPaymentAsync(123456);
 ```
 ***
 ### SuspendPaymentPlanAsync
@@ -438,7 +438,7 @@ SuspendPaymentPlanAsync suspends an existing Payment Plan
 #### Example:
 
 ```
-await customerService.SuspendPaymentPlanAsync(123456);
+await paymentScheduleService.SuspendPaymentPlanAsync(123456);
 ```
 ***
 ### SuspendRecurringPaymentAsync
@@ -452,7 +452,7 @@ SuspendRecurringPaymentAsync suspends an existing Recurring Payment
 #### Example:
 
 ```
-await customerService.SuspendRecurringPaymentAsync(123456);
+await paymentScheduleService.SuspendRecurringPaymentAsync(123456);
 ```
 ***
 ### UpdateRecurringPaymentAsync
@@ -477,5 +477,5 @@ var recurringPayment = new RecurringPayment
 	ExecutionFrequencyType = ExecutionFrequencyType.LastOfMonth
 };
 
-var result = await customerService.UpdateRecurringPaymentAsync(recurringPayment);
+var result = await paymentScheduleService.UpdateRecurringPaymentAsync(recurringPayment);
 ```
